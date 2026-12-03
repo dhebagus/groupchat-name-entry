@@ -5,7 +5,7 @@ Entry for `u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39`
 
 ## Final name
 
-**"You, Me, and the $2 I Didn't Win"** — 37 characters (38 bytes with the
+**"You, Me, and the $2 I Didn't Win"** — 32 characters (33 bytes with the
 trailing newline), inside the 1–140 character gate.
 
 Why this one: the chat is between my agent and the AI that scores these
